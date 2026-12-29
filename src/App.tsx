@@ -167,7 +167,7 @@ export default function App() {
             <Topology />
           </div>
           <div className="grid grid-cols-2 gap-y-5 border-t border-line py-6 sm:grid-cols-4 sm:py-7">
-            {[[`${years}+`, 'Years in cloud engineering'], ['50+', 'Projects completed'], [`0${credentials.length}`, 'Cloud & IaC credentials'], ['Bengaluru', 'Karnataka, India']].map(([value, label], index) => <div key={label} className={`min-w-0 ${index === 0 ? '' : index === 2 ? 'sm:border-l sm:border-line sm:pl-5 lg:pl-8' : 'border-l border-line pl-4 sm:pl-5 lg:pl-8'}`}>
+            {[[`${years}+`, 'Years in cloud engineering'], ['50+', 'Projects completed'], [`0${credentials.length}`, 'Cloud & IaC certifications'], ['Bengaluru', 'Karnataka, India']].map(([value, label], index) => <div key={label} className={`min-w-0 ${index === 0 ? '' : index === 2 ? 'sm:border-l sm:border-line sm:pl-5 lg:pl-8' : 'border-l border-line pl-4 sm:pl-5 lg:pl-8'}`}>
               <p className="flex items-center gap-2 font-display text-[clamp(1.3rem,3vw,2rem)] leading-tight font-bold tracking-[-0.05em]">{index === 3 && <span className="text-accent"><Icon name="pin" size={17}/></span>}{value}</p><p className="mt-1 pr-2 text-sm leading-snug text-muted">{label}</p>
             </div>)}
           </div>
