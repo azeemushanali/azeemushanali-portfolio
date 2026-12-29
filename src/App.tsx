@@ -36,7 +36,7 @@ const stack = [
 const credentials = [
   ['AWS Certified Solutions Architect – Associate', 'Amazon Web Services'],
   ['AWS Certified Cloud Practitioner', 'Amazon Web Services'],
-  ['AWS Certified Network Speciality', 'Amazon Web Services'],
+  ['AWS Certified Advanced Networking – Specialty (ANS-C01)', 'Amazon Web Services'],
   ['Azure Certified', 'Microsoft'],
   ['Terraform Certified', 'HashiCorp'],
 ]
